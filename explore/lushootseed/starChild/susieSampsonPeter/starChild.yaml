@@ -689,22 +689,21 @@ lines:
      morphemeGloss: [sconj,stat–tie–ecs=now,prox,here,he,log]
      english: ‘And she ties it to a stick.’
  
-#     startTime:
-#     endTime:
-#     lushootseed: ɬuɬaq’ dᶻixʷ
-#     morphemes: [ɬu=ɬaq’a	dᶻixʷ]
-#     morphemeGloss: [irr=fall	first]
-#     english: ‘It will land first.’
-# 
-# gʷəl tililəb ɬasgʷib kʷi ɬuscəq’šadəbs dəxʷəsaydxʷs tiʔiɬ ɬusɬaʔs dxʷʔal tiʔiɬ pədixʷ
-# gʷəl	til–iləb	ɬu=ʔas–gʷib	kʷi	ɬu=s=cəq’•šad–b=s
-# sconj	immediately–intns	irr=stat–prepare	rem	irr=nm=jab•foot–md=3po
-# dəxʷ=ʔas–hay–dxʷ=s	tiʔiɬ	ɬu=s=ɬaʔ=s	dxʷ–ʔal
-# adnm=stat–know–dc=3po	dist	irr=nm=arrive.there=3po	cntrpt–at
-# tiʔiɬ	pədixʷ
-# dist	soil
-# ‘And it will be ready for her to stand upon; that’s how she’ll know it has reached the ground’
-# 
+     startTime: 291441
+     endTime: 297524
+     lushootseed: ɬuɬaq̓ dᶻixʷ. gʷəl tililəb ɬasgʷib kʷi ɬuscəq’šadəbs 
+     morphemes: [ɬu=ɬaq̓a,dᶻixʷ,gʷəl,til–iləb,ɬu=ʔas–gʷib,kʷi,ɬu=s=cəq’•šad–b=s]
+     morphemeGloss: [irr=fall,first,sconj,immediately–intns,irr=stat–prepare,rem,irr=nm=jab•foot–md=3po]
+     english: ‘It will land first. And it will be ready for her to stand upon’
+ 
+
+     startTime: 299189
+     endTime: 304785
+     lushootseed: dəxʷəsaydxʷs tiʔiɬ ɬusɬaʔs dxʷʔal tiʔiɬ pədixʷ gʷəl ɬucəq’šadəb
+     morphemes: [dəxʷ=ʔas–hay–dxʷ=s,tiʔiɬ,ɬu=s=ɬaʔ=s,dxʷ–ʔal tiʔiɬ,pədixʷ,gʷəl,ɬu=cəq’•šad–b]
+     morphemeGloss: [adnm=stat–know–dc=3po,dist,irr=nm=arrive.there=3po,cntrpt–at,dist,soil,sconj,irr=jab•foot–md]
+     english:  'That’s how she’ll know it has reached the ground. And she will stand on it.’
+ 
 #     startTime:
 #     endTime:
 #     lushootseed: gʷəl ɬucəq’šadəb
@@ -712,181 +711,230 @@ lines:
 #     morphemeGloss: [sconj	irr=jab•foot–md]
 #     english: ‘And she will stand on it.’
 # 
-#     startTime:
-#     endTime:
-#     lushootseed: həbuʔ
-#     morphemes: [həbuʔ]
-#     morphemeGloss: [haboo]
-#     english: AS: ‘Haboo.’
+     startTime: 305249
+     endTime:   305946
+     lushootseed: həbuʔ
+     morphemes: [həbuʔ]
+     morphemeGloss: [haboo]
+     english: AS: ‘Haboo.’
+ 
+     startTime: 308343
+     endTime: 313041
+     lushootseed: t’ugʷuˑd tiʔəʔ gʷəl ɬaˑʔ
+     morphemes: [t’ukʷu–t,tiʔəʔ,gʷəl,ɬaʔ]
+     morphemeGloss: [measure–ics,prox,sconj,arrive.there]
+     english: SSP: ‘She measures it. And it reaches there.’
+ 
+     startTime: 313551
+     endTime: 316786
+     lushootseed: ƛ’ubiləxʷ tx̌ʷuˑd
+     morphemes: [ƛ’ub–il=axʷ,tx̌ʷu–t]
+     morphemeGloss: [well–inch=now,pull–ics]
+     english: It is all right now. She pulls it.
 # 
-#     startTime:
-#     endTime:
-#     lushootseed: t’ugʷuˑd tiʔəʔ
-#     morphemes: [t’ukʷu–t	tiʔəʔ]
-#     morphemeGloss: [measure–ics	prox]
-#     english: SSP: ‘She measures it.’
-# 
-#     startTime:
-#     endTime:
-#     lushootseed: gʷəl ɬaˑʔ
-#     morphemes: [gʷəl	ɬaʔ]
-#     morphemeGloss: [sconj	arrive.there]
-#     english: ‘And it reaches there.’
-# 
-#     startTime:
-#     endTime:
-#     lushootseed: ƛ’ubiləxʷ
-#     morphemes: [ƛ’ub–il=axʷ]
-#     morphemeGloss: [well–inch=now]
-#     english: ‘It is all right now.’
-# 
-#     lushootseed: tx̌ʷuˑd
+#     lushootseed: 
 #     morphemes: [tx̌ʷu–t]
 #     morphemeGloss: [pull–ics]
 #     english: ‘She pulls it.’
 # 
-#     lushootseed: cuuc tsiʔəʔ suq’ʷaʔs
-#     morphemes: [cut–c	tsiʔəʔ	suq’ʷaʔ–s]
-#     morphemeGloss: [say–altv	prox:fem	younger.sibling–3po]
-#     english: ‘She says to her sister,’
-# 
+
+
+     startTime: 317781
+     endTime: 320897
+     lushootseed: cuuc tsiʔəʔ suq’ʷaʔs x̌ʷul’ čəxʷ ɬaskʷədyic 
+     morphemes: [cut–c,tsiʔəʔ,suq’ʷaʔ–s,x̌ʷul’,čəxʷ,ɬu=ʔas–kʷəda–yi–t–s]
+     morphemeGloss: [say–altv,prox:fem,younger.sibling–3po,just,2sg.sub,irr=stat–grasp–dat–ics–1sg.obj]
+     english: She says to her sister, "You will just be holding on to it for me."
+
+
+ 
 #     lushootseed: x̌ʷul’ čəxʷ ɬaskʷədyic 
 #     morphemes: [x̌ʷul’	čəxʷ	ɬu=ʔas–kʷəda–yi–t–s]
 #     morphemeGloss: [just	2sg.sub	irr=stat–grasp–dat–ics–1sg.obj]
 #     english: ‘ “You will just be holding on to it for me.’
 # 
-#     lushootseed: həbuʔ
-#     morphemes: [həbuʔ]
-#     morphemeGloss: [haboo]
-#     english: AS: ‘Haboo.’
-# 
-#     lushootseed: ʔu gʷəl čəxʷ ɬaskʷədyic
-#     morphemes: [ʔu	gʷəl	čəxʷ	ɬu=ʔas–kʷəda–yi–t–s]
-#     morphemeGloss: [intj	sconj	2sg.sub	irr=stat–grasp–dat–ics–1sg.obj]
-#     english: SSP: ‘ “Oh, and you will be holding on to it for me.’
-# 
+     startTime: 321061
+     endTime: 321657
+     lushootseed: həbuʔ
+     morphemes: [həbuʔ]
+     morphemeGloss: [haboo]
+     english: AS: ‘Haboo.’
+ 
+     startTime: 321905
+     endTime: 326551
+     lushootseed: ʔu gʷəl čəxʷ ɬaskʷədyic x̌ʷul’ šəlcutəxʷ čəd
+     morphemes: [ʔu	gʷəl	čəxʷ	ɬu=ʔas–kʷəda–yi–t–s x̌ʷul’	šəls–t–sut=axʷ	čəd]
+     morphemeGloss: [intj	sconj	2sg.sub	irr=stat–grasp–dat–ics–1sg.obj just	hanging.down–ics–refl=now	1sg.sub]
+     english: SSP: ‘ “Oh, and you will be holding on to it for me. I’ll just let myself down.” ’
+ 
 #     lushootseed: x̌ʷul’ šəlcutəxʷ čəd
 #     morphemes: [x̌ʷul’	šəls–t–sut=axʷ	čəd]
 #     morphemeGloss: [just	hanging.down–ics–refl=now	1sg.sub]
 #     english: ‘ “I’ll just let myself down.” ’
 # 
-#     lushootseed: šəlstəb ʔə tsiʔəʔ suq’ʷaˑʔs
-#     morphemes: [šəls–t–b	ʔə	tsiʔəʔ	suq’ʷaʔ–s]
-#     morphemeGloss: [hanging.down–ics–pass	Pr	prox:fem	younger.sibling–3po]
-#     english: ‘She is lowered by her sister.’
-# 
-# ɬubuusaɬ kʷi ɬudstitx̌ʷud čxʷa ɬukʷaʔəd čəda ɬutx̌ʷuˑdəxʷ
-# ɬu=buus•aɬ	kʷi	ɬu=d=s=ti–tx̌ʷu–t	čxʷa	ɬu=kʷaʔ–t
-# irr=four•cls	rem	irr=1sg.po=nm=attn–pull–ics	2sg.coord	irr=released–ics
-# čəda	ɬu=tx̌ʷu–t=axʷ
-# 1sg.coord	irr=pull–ics=now
-# ‘ “I shall pull it four times, then you let it go and I’ll pull it.” ’
-# 
-#     lushootseed: ɬupukʷəb
-#     morphemes: [ɬu=pukʷəb]
-#     morphemeGloss: [irr=pile]
-#     english: ‘ “It will pile up.” ’
-# 
+     startTime: 327379
+     endTime: 329844
+     lushootseed: šəlstəb ʔə tsiʔəʔ suq’ʷaˑʔs
+     morphemes: [šəls–t–b,ʔə,tsiʔəʔ,suq’ʷaʔ–s]
+     morphemeGloss: [hanging.down–ics–pass,Pr,prox:fem,younger.sibling–3po]
+     english: ‘She is lowered by her sister.’
+ 
+     startTime: 330094
+     endTime: 335372
+     lushootseed: ɬubuusaɬ kʷi ɬudstitx̌ʷud čxʷa ɬukʷaʔəd čəda ɬutx̌ʷuˑdəxʷ
+     morphemes: [ɬu=buus•aɬ,kʷi,ɬu=d=s=ti–tx̌ʷu–t,čxʷa,ɬu=kʷaʔ–t,čəda,ɬu=tx̌ʷu–t=axʷ]
+     morphemeGloss: [irr=four•cls,rem,irr=1sg.po=nm=attn–pull–ics,2sg.coord,irr=released–ics,1sg.coord,irr=pull–ics=now]
+     english: ‘ “I shall pull it four times, then you let it go and I’ll pull it.” ’
+ 
+     startTime: 335956
+     endTime: 337091
+     lushootseed: ɬupukʷəb
+     morphemes: [ɬu=pukʷəb]
+     morphemeGloss: [irr=pile]
+     english: ‘ “It will pile up.” ’
+ 
+#     startTime: 
+#     endTime: 
 #     lushootseed: ʔux̌ʷ
 #     morphemes: [ʔux̌ʷ]
 #     morphemeGloss: [go]
 #     english: ‘She goes’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: gʷəl ɬaʔ
 #     morphemes: [gʷəl	ɬaʔ]
 #     morphemeGloss: [sconj	arrive.there]
 #     english: ‘And she arrives.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: titx̌ʷud titx̌ʷud titx̌ʷud
 #     morphemes: [ti–tx̌ʷu–t	ti–tx̌ʷu–t	ti–tx̌ʷu–t]
 #     morphemeGloss: [attn–pull–ics	attn–pull–ics	attn–pull–ics]
 #     english: ‘She pulls, and pulls, and pulls.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: buusaɬ kʷi stx̌ʷuds
 #     morphemes: [buus•aɬ	kʷi	s=tx̌ʷu–t=s]
 #     morphemeGloss: [four•cls	rem	nm=pull–ics=3po]
 #     english: ‘She pulls four times’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: gʷəl kʷaʔtəb ʔə tsi
 #     morphemes: [gʷəl	kʷaʔ–t–b	ʔə	tsi]
 #     morphemeGloss: [sconj	released–ics–pass	Pr	spec:fem]
 #     english: ‘And it is released by (her sister).’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: həbuʔ
 #     morphemes: [həbuʔ]
 #     morphemeGloss: [haboo]
 #     english: AS: ‘Haboo.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: huy tx̌ʷudəxʷ
 #     morphemes: [huy	tx̌ʷu–t=axʷ]
 #     morphemeGloss: [sconj	pull–ics=now]
 #     english: SSP: ‘Then she pulls it.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: gʷəl pukʷəb
 #     morphemes: [gʷəl	pukʷəb]
 #     morphemeGloss: [sconj	pile]
 #     english: ‘And it piles up.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: ʔibəšəxʷ
 #     morphemes: [ʔibəš=axʷ]
 #     morphemeGloss: [travel=now]
 #     english: ‘She walks.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: gʷəč’əbaxʷ ʔə kʷi dᶻəɬixʷ
 #     morphemes: [gʷəč’–b=axʷ	ʔə	kʷi	dᶻəɬixʷ]
 #     morphemeGloss: [search–csmd=now	Pr	rem	creek]
 #     english: ‘She searches now for a creek.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: ʔiˑbəš dᶻəlucid ʔə tiʔiɬ duqʷač
 #     morphemes: [ʔibəš	dᶻəlucid	ʔə	tiʔiɬ	duqʷač]
 #     morphemeGloss: [travel	cross.river	Pr	dist	Nookachamps]
 #     english: ‘She walks to the banks of the Nookachamps River.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: həbuʔ
 #     morphemes: [həbuʔ]
 #     morphemeGloss: [haboo]
 #     english: AS: ‘Haboo.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: diɬ sdaʔs
 #     morphemes: [diɬ	sdaʔ–s]
 #     morphemeGloss: [foc	name–3po]
 #     english: SSP: ‘That is its name.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: duqʷač kʷi sədaʔad[s]əxʷ
 #     morphemes: [duqʷač	kʷi	s=lə=daʔa–t=s=axʷ]
 #     morphemeGloss: [Nookachamps	rem	nm=prog=name–ics=3po=now]
 #     english: ‘What she is naming it now is Nookachamps.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: cədiləxʷ tiʔəiɬ lədaʔad
 #     morphemes: [cədiɬ=axʷ	tiʔiɬ	lə=daʔa–t]
 #     morphemeGloss: [he=now	dist	prog=name–ics]
 #     english: ‘What she names it is that.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: diɬ duqʷač tiʔiɬ
 #     morphemes: [diɬ	duqʷač	tiʔiɬ]
 #     morphemeGloss: [foc	duqʷač	dist]
 #     english: ‘That one’s the Nookachamp.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: ʔuˑx̌ʷ
 #     morphemes: [ʔux̌ʷ]
 #     morphemeGloss: [go]
 #     english: ‘She goes.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: gʷəl ʔalil tiʔiɬ lil
 #     morphemes: [gʷəl	ʔal–il	tiʔiɬ	lil]
 #     morphemeGloss: [sconj	at–inch	dist	far]
 #     english: ‘And she arrives a long way off.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: lil tiʔiɬ sʔibəš[s]
 #     morphemes: [lil	tiʔiɬ	s=ʔibəš=s]
 #     morphemeGloss: [far	dist	nm=travel=3po]
 #     english: ‘She walks a long way.’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: ɬustabəxʷ kʷi dsʔəladᶻiʔɬ
 #     morphemes: [ɬu=stab=axʷ	kʷi	 d=s=ʔəladᶻ•iʔɬ]
 #     morphemeGloss: [irr=what=now	rem	 1sg.po=nm=care.for•child]
 #     english: ‘ “What will I use for a babysitter?’
 # 
+#     startTime: 
+#     endTime: 
 #     lushootseed: ɬustabəxʷ kʷi ɬasʔəladᶻiʔɬyic
 #     morphemes: [ɬu=stab=axʷ	kʷi	ɬu=ʔas–ʔəladᶻ•iʔɬ–yi–t–s]
 #     morphemeGloss: [irr=what=now	rem	irr=stat–care.for•child–dat–ics–1sg.obj]

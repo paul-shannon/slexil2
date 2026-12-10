@@ -1,0 +1,143 @@
+CODE_ROOT=/Users/paul/github/slexil2
+LANGUAGE = tlingit
+HELP_FILE = ../help-tlingit.html
+HELP_BUTTON_LABEL = "How To"
+HOST = https://aklanguages.uas.alaska.edu
+SCP_HOST = ptshannon@10.194.218.48
+
+default:
+	@echo eafStructure
+	@echo movieCurl
+	@echo movieScp
+	@echo venv
+	@echo checkTimes
+	@echo removeSpeakerIDs
+	@echo html
+	@echo e2s
+	@echo e2s-fixOverlaps
+	@echo e2s2h
+	@echo s2h
+	@echo s2hv
+	@echo publish
+	@echo publish-alberta
+	@echo view
+	@echo viewRemote
+	@echo eafscp
+	@echo update
+	@echo viewIndex
+	@echo server-pid
+	@echo pid
+	@echo view-in-local-server
+	@echo rangeServer
+
+venv:
+	@echo source $(CODE_ROOT)/py3119slexil/bin/activate
+
+eafStructure:
+	python -i $(CODE_ROOT)/utils/eafStructure.py --eaf $(EAF)
+
+movieCurl:
+	curl -I $(HOST)/$(LANGUAGE)/$(VID)
+
+movieScp:
+	scp $(VID) $(SCP_HOST):$(LANGUAGE)
+	
+checkTimes:
+	python  $(CODE_ROOT)/utils/eafCheck.py --eaf $(EAF) --times
+
+e2s:
+	python /Users/paul/github/slexil2/utils/eaf2sfmt.py \
+      --eaf $(EAF) \
+      --title $(TITLE) \
+      --outputDir .
+
+e2s-fixOverlaps:
+	python /Users/paul/github/slexil2/utils/eaf2sfmt.py \
+      --eaf $(EAF) \
+      --title $(TITLE) \
+      --fixOverlappingTimeSegments \
+      --outputDir .
+
+removeSpeakerIDs:
+	python /Users/paul/github/slexil2/utils/removeSpeakerIDs.py $(SFMT.FILE)
+
+s2h:
+	python /Users/paul/github/slexil2/utils/sfmt2html.py \
+       --sfmt $(SFMT.FILE) \
+       --htmlFile $(HTML.FILE) \
+       --pageTitle $(TITLE) \
+       --helpFile $(HELP_FILE) \
+       --helpButtonLabel $(HELP_BUTTON_LABEL) \
+       --provideRecording \
+       --outputDir .
+#       --verbose \
+
+s2hv:
+	python /Users/paul/github/slexil2/utils/sfmt2html.py \
+       --sfmt $(SFMT.FILE) \
+       --htmlFile $(HTML.FILE) \
+       --pageTitle $(TITLE) \
+       --helpFile $(HELP_FILE) \
+       --helpButtonLabel $(HELP_BUTTON_LABEL) \
+       --provideRecording \
+       --verbose \
+       --outputDir .
+
+
+e2s2h:
+	python /Users/paul/github/slexil2/utils/eaf2sfmt2html.py \
+       --eaf $(EAF) \
+       --html $(HTML.FILE) \
+       --pageTitle $(TITLE) \
+       --helpFile $(HELP_FILE) \
+       --helpButtonLabel $(HELP_BUTTON_LABEL) \
+       --fixOverlappingTimeSegments \
+       --outputDir .
+
+
+
+html:
+	python $(CODE_ROOT)/utils/eaf2html.py  \
+	                     --eaf $(EAF) \
+                        --tierGuide ../tierGuide.yaml \
+                        --helpFile $(HELP_FILE) \
+                        --helpButtonLabel $(HELP_BUTTON_LABEL) \
+                        --pageTitle $(TITLE) \
+                        --verbose \
+                        --fixOverlappingTimeSegments \
+	                     --fontSizeControls
+
+publish-alberta:
+	scp $(HTML.FILE) pshannon@206.12.95.4:www/$(LANGUAGE)/$(HTML.FILE)
+
+publish:
+	scp $(HTML.FILE) $(SCP_HOST):$(LANGUAGE)/$(HTML.FILE)
+
+view:
+	open $(HTML.FILE)
+
+viewRemote:
+	open $(HOST)/$(LANGUAGE)/$(HTML.FILE)
+
+eafscp:
+	scp $(EAF) pshannon@206.12.95.4:www/$(LANGUAGE)/eaf/
+
+publish-uas:
+	scp $(HTML.FILE) ptshannon@10.194.218.48:tlingit/
+
+update:  e2s2h removeSpeakerIDs s2h publish-uas viewRemote
+
+viewIndex:
+	open $(HOST)/$(LANGUAGE)
+
+view-in-local-server:
+	open http://localhost:$(PORT)/$(HTML.FILE)
+
+rangeServer:
+	python -m RangeHTTPServer $(PORT) &
+
+pid: server-pid
+
+server-pid:
+	lsof -i -n -P | grep $(PORT)
+
