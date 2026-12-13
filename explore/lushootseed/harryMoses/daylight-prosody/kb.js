@@ -32,6 +32,16 @@ kb = {
 `
 <b>ʔəs–šuɬ–c–b</b>
 
+The ∅ object (goal) is the <i>blinking daylight</i> of the previous line.
+
+Beck Grammar, p353, section 6.2: The application of the passive
+suffix results in a form in which the PATIENT/ENDPOINT (the object of
+the transitive form) is realized as the subject of the passive form
+and the AGENT/INITIATOR (the transitive subject) is realized as an
+agentive complement (Section 8.1.7) introduced by the general
+preposition ʔə.
+
+
 <ul>
    <li><b>ʔəs-</b> condition or state exists [verbal inflectional prefix of stative aspect] [LD 13]
    <li><b>šuɬ</b> look, see; appearance [LD 213]
@@ -43,8 +53,7 @@ kb = {
    <ul>
      <li> portmanteau of suffix sequence <b>-t-s</b>, a transitive
      suffix marking patient-oriented verbs
-     <li> often converts a verb of motion into one which takes a goal
-      patient
+     <li> often converts a verb of motion into one which takes a goal, patient
      <li> vowels are lengthened before this suffix
      <li> "allative applicative" (ALTV): Adds a new argument to the
         valency of  its base, most frequently a GOAL, which is

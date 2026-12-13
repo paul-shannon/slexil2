@@ -1,5 +1,77 @@
 linguistics = {
 
+"   ONI":
+`
+<b>ONI: One Nominal Interpretation</b>
+
+Gerdts' rule is usually called the **One-Nominal Interpretation**
+(ONI). In Lushootseed, as Thom Hess and David Beck describe it, the
+rule shows up in a stronger form. It isn't only a rule about how to
+read a lone NP. It's a ban on more than one third-person direct NP in
+a clause.
+
+
+## How it applies in Lushootseed
+
+In Lushootseed the same pattern is built into how verbs are formed. Hess (1973, 1993) sorts verb suffixes into two groups:
+
+- **Patient-oriented** suffixes: *-t/-d* (transitive), *-s* (applicative), *-dxʷ* (lack of control) and *-txʷ* (causative). With these, a lone NP is the patient:
+<pre>
+  ʔu-gʷəč̓-əd tsi č̓ač̓as
+  PNT-seek-TR D.F child
+  he/she looked for the girl
+</pre>
+
+- **Agent-oriented** suffixes, such as the middle *-b*. With these, a lone NP is the agent:
+<pre>
+  ʔu-gʷəč̓-əb tsi č̓ač̓as
+  the girl looked for (someone)
+</pre>
+
+Beck (2000, *Studies in Language* 24) ties the patient-oriented
+pattern directly to Gerdts' law in his footnote 5. He also argues that
+Lushootseed has gone further than its relatives. It has turned the ONI
+into an "absolute prohibition" against more than one NP per clause. He
+states it in his notes on causation this way: "Only one third-person
+direct actant (subject or direct object) may be overt in a clause.
+Third-person subjects of transitives are dropped, while first- and
+second-person subjects appear as pronominal clitics, which aren't
+NPs. So *ʔu-gʷəč̓-əd čəd tsi č̓ač̓as* ('I looked for the girl') is
+fine. A clause like *'the man looked for the dog', with two full NPs
+and a transitive verb, is not.
+
+To express both a third-person agent and a patient, one of them has to be oblique, marked with the preposition *ʔə*:
+
+- **Middle:** the agent is the direct NP and the patient goes in a *ʔə*-phrase ('the boy looked for the dog').
+- **Passive** (*-t-əb*): the patient is the direct NP and the agent goes in a *ʔə*-phrase. An example from a story is 'they were swallowed by that whale', *bəq̓ʷ-t-əb-axʷ ø ʔə tiʔił č̓xʷəluʔ*.
+
+<pre>
+tušudub ʔə tiʔəʔ ʔaciɬtabixʷ.
+tu-šuɬ–dxʷ–b ʔə tiʔəʔ ʔaciɬtabixʷ
+PAST-see–DC–PASS PR PROX people
+He is seen by these people.
+</pre>
+
+## Different analyses
+
+- **Jelinek & Demers (1983)** read this as split ergativity: third-person NPs are absolutives and agents appear in PPs.
+- **Beck rejects that view.** He treats the lone NP in a transitive clause as a real direct object, and the missing third-person agent as a subject that has been dropped. His argument is that the grammar requires the discourse topic to be the syntactic subject. Since the topic can be recovered from context, it is left out, and the one-NP rule then keeps the overt subject out of transitive clauses. The passive lets a topical patient stay subject when a non-topical agent comes in.
+- **Hess's Agent-Patient Restriction** (1973) says a Puget Sound Salish clause can't have both an agent and a patient as NPs. Thompson & Armagost (1996) published counterexamples to it, mostly from texts, and called for more research.
+
+Halkomelem and Lushootseed share the absolutive-first rule for reading a single nominal. Halkomelem treats it as a rule about interpretation and still allows two NPs. Lushootseed treats it as a hard limit of one NP per clause, and its voice and orientation morphology does the work of choosing which argument gets that slot.
+
+On the web logs: ClaudeBot is Anthropic's crawler, and it follows robots.txt. If you'd like it to stay away from those pages, or not, you can set that there.
+
+Sources:
+- [Gerdts 1980 (UBC Working Papers)](https://lingpapers.sites.olt.ubc.ca/files/2018/03/1980_Gerdts.pdf)
+- [Beck, "Transitivity and Causation in Lushootseed Morphology" (notes)](https://sites.ualberta.ca/~dbeck/CAUS.pdf)
+- [Beck 2000, "Semantic agents, syntactic subjects, and discourse topics"](https://era.library.ualberta.ca/files/9g54xk31h/Lsubjects.pdf)
+- [Thompson & Armagost 1996](https://lingpapers.sites.olt.ubc.ca/files/2018/03/1996_Thompson_Armagost.pdf)
+
+
+`,
+
+
 "reduplications":
 
 `
@@ -4165,8 +4237,8 @@ Adds a new argument to the valency of its base, most frequently a
 GOAL, which is realized as the direct object of the derived verb:
 
 <pre>
-gʷəl ɬuʔəƛ’cbuɬ əlgʷəʔ …
-gʷəl ɬu=ʔəƛ’–c–buɬ əlgʷəʔ
+gʷəl ɬuʔəƛ̓cbuɬ əlgʷəʔ …
+gʷəl ɬu=ʔəƛ̓–c–buɬ əlgʷəʔ
 then IRR=come–ALTV–1PL.OBJ PL
 ‘then they will come for us’
 </pre>
@@ -4174,8 +4246,8 @@ then IRR=come–ALTV–1PL.OBJ PL
 (Hess 2006: 72, line 712)
 
 <pre>
-cuuc tiʔəʔ qaw’qs
-[cut–c,tiʔəʔ,qaw’qs]
+cuuc tiʔəʔ qaw̓qs
+[cut–c,tiʔəʔ,qaw̓qs]
 [say–altv,prox,raven]
 Raven says to him
 </pre>
