@@ -793,13 +793,13 @@ lines:
      morphemeGloss: [irr=pile]
      english: ‘ “It will pile up.” ’
  
-#     startTime: 
-#     endTime: 
-#     lushootseed: ʔux̌ʷ
-#     morphemes: [ʔux̌ʷ]
-#     morphemeGloss: [go]
-#     english: ‘She goes’
-# 
+     startTime: 339372
+     endTime: 344567
+     lushootseed: ʔux̌ʷ gʷəl ɬaʔ titx̌ʷud titx̌ʷud titx̌ʷud
+     morphemes: [ʔux̌ʷ,gʷəl,ɬaʔ,ti–tx̌ʷu–t,ti–tx̌ʷu–t,ti–tx̌ʷu–t]
+     morphemeGloss: [go,sconj,arrive.there,attn–pull–ics,attn–pull–ics,attn–pull–ics]
+     english: ‘She goes. And she arrives. She pulls, and pulls, and pulls.’
+ 
 #     startTime: 
 #     endTime: 
 #     lushootseed: gʷəl ɬaʔ
@@ -814,13 +814,13 @@ lines:
 #     morphemeGloss: [attn–pull–ics	attn–pull–ics	attn–pull–ics]
 #     english: ‘She pulls, and pulls, and pulls.’
 # 
-#     startTime: 
-#     endTime: 
-#     lushootseed: buusaɬ kʷi stx̌ʷuds
-#     morphemes: [buus•aɬ	kʷi	s=tx̌ʷu–t=s]
-#     morphemeGloss: [four•cls	rem	nm=pull–ics=3po]
-#     english: ‘She pulls four times’
-# 
+     startTime: 344894
+     endTime: 347679
+     lushootseed: buusaɬ kʷi stx̌ʷuds gʷəl kʷaʔtəb ʔə tsi
+     morphemes: [buus•aɬ,kʷi,s=tx̌ʷu–t=s,gʷəl,kʷaʔ–t–b,ʔə,tsi]
+     morphemeGloss: [four•cls,rem,nm=pull–ics=3po,sconj,released–ics–pass,Pr,spec:fem]
+     english: ‘She pulls four times. And it is released by (her sister).’
+ 
 #     startTime: 
 #     endTime: 
 #     lushootseed: gʷəl kʷaʔtəb ʔə tsi
@@ -828,20 +828,20 @@ lines:
 #     morphemeGloss: [sconj	released–ics–pass	Pr	spec:fem]
 #     english: ‘And it is released by (her sister).’
 # 
-#     startTime: 
-#     endTime: 
-#     lushootseed: həbuʔ
-#     morphemes: [həbuʔ]
-#     morphemeGloss: [haboo]
-#     english: AS: ‘Haboo.’
-# 
-#     startTime: 
-#     endTime: 
-#     lushootseed: huy tx̌ʷudəxʷ
-#     morphemes: [huy	tx̌ʷu–t=axʷ]
-#     morphemeGloss: [sconj	pull–ics=now]
-#     english: SSP: ‘Then she pulls it.’
-# 
+     startTime: 348020
+     endTime: 348510
+     lushootseed: həbuʔ
+     morphemes: [həbuʔ]
+     morphemeGloss: [haboo]
+     english: AS: ‘Haboo.’
+ 
+     startTime: 348579
+     endTime: 351408
+     lushootseed: huy tx̌ʷudəxʷ gʷəl pukʷəb
+     morphemes: [huy,tx̌ʷu–t=axʷ,gʷəl,pukʷəb]
+     morphemeGloss: [sconj,pull–ics=now,sconj,pile]
+     english: SSP: ‘Then she pulls it. And it piles up.’
+ 
 #     startTime: 
 #     endTime: 
 #     lushootseed: gʷəl pukʷəb
