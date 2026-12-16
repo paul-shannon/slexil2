@@ -849,27 +849,27 @@ lines:
 #     morphemeGloss: [sconj	pile]
 #     english: ‘And it piles up.’
 # 
-#     startTime: 
-#     endTime: 
-#     lushootseed: ʔibəšəxʷ
-#     morphemes: [ʔibəš=axʷ]
-#     morphemeGloss: [travel=now]
-#     english: ‘She walks.’
-# 
-#     startTime: 
-#     endTime: 
-#     lushootseed: gʷəč’əbaxʷ ʔə kʷi dᶻəɬixʷ
-#     morphemes: [gʷəč’–b=axʷ	ʔə	kʷi	dᶻəɬixʷ]
-#     morphemeGloss: [search–csmd=now	Pr	rem	creek]
-#     english: ‘She searches now for a creek.’
-# 
-#     startTime: 
-#     endTime: 
-#     lushootseed: ʔiˑbəš dᶻəlucid ʔə tiʔiɬ duqʷač
-#     morphemes: [ʔibəš	dᶻəlucid	ʔə	tiʔiɬ	duqʷač]
-#     morphemeGloss: [travel	cross.river	Pr	dist	Nookachamps]
-#     english: ‘She walks to the banks of the Nookachamps River.’
-# 
+     startTime: 354846
+     endTime: 356131
+     lushootseed: ʔibəšəxʷ
+     morphemes: [ʔibəš=axʷ]
+     morphemeGloss: [travel=now]
+     english: ‘She walks.’
+ 
+     startTime: 357097
+     endTime: 359105
+     lushootseed: gʷəč̓əbaxʷ ʔə kʷi dᶻəɬixʷ
+     morphemes: [gʷəč̓–b=axʷ,ʔə,kʷi,dᶻəɬixʷ]
+     morphemeGloss: [search–csmd=now,Pr,rem,creek]
+     english: ‘She searches now for a creek.’
+ 
+     startTime: 360485
+     endTime: 366870
+     lushootseed: ʔiˑbəš dᶻəlucid ʔə tiʔiɬ duqʷač. həbuʔ
+     morphemes: [ʔibəš,dᶻəlucid,ʔə,tiʔiɬ,duqʷač,həbuʔ]
+     morphemeGloss: [travel,cross.river,Pr,dist,Nookachamps,haboo]
+     english: ‘She walks to the banks of the Nookachamps River.’ AS: ‘Haboo.’
+ 
 #     startTime: 
 #     endTime: 
 #     lushootseed: həbuʔ
@@ -877,218 +877,278 @@ lines:
 #     morphemeGloss: [haboo]
 #     english: AS: ‘Haboo.’
 # 
+     startTime: 367308
+     endTime: 368287
+     lushootseed: diɬ sdaʔs
+     morphemes: [diɬ,sdaʔ–s]
+     morphemeGloss: [foc,name–3po]
+     english: SSP: ‘That is its name.’
+ 
+     startTime: 368496
+     endTime: 371349
+     lushootseed: duqʷač kʷi sədaʔad[s]əxʷ
+     morphemes: [duqʷač,kʷi,s=lə=daʔa–t=s=axʷ]
+     morphemeGloss: [Nookachamps,rem,nm=prog=name–ics=3po=now]
+     english: ‘What she is naming it now is Nookachamps.’
+ 
+     startTime: 371429
+     endTime: 372879
+     lushootseed: cədiləxʷ tiʔəiɬ lədaʔad
+     morphemes: [cədiɬ=axʷ,tiʔiɬ,lə=daʔa–t]
+     morphemeGloss: [he=now,dist,prog=name–ics]
+     english: ‘What she names it is that.’
+ 
+     startTime: 375131
+     endTime: 376637
+     lushootseed: diɬ duqʷač tiʔiɬ
+     morphemes: [diɬ,duqʷač,tiʔiɬ]
+     morphemeGloss: [foc,duqʷač,dist]
+     english: ‘That one’s the Nookachamp.’
+ 
+     startTime: 377476
+     endTime: 379799
+     lushootseed: ʔuˑx̌ʷ
+     morphemes: [ʔux̌ʷ]
+     morphemeGloss: [go]
+     english: ‘She goes.’
+ 
+     startTime: 379895
+     endTime: 382926
+     lushootseed: gʷəl ʔalil tiʔiɬ lil
+     morphemes: [gʷəl,ʔal–il,tiʔiɬ,lil]
+     morphemeGloss: [sconj,at–inch,dist,far]
+     english: ‘And she arrives a long way off.’
+ 
+     startTime: 383196
+     endTime: 386055
+     lushootseed: lil tiʔiɬ sʔibəš[s]
+     morphemes: [lil	tiʔiɬ	s=ʔibəš=s]
+     morphemeGloss: [far	dist	nm=travel=3po]
+     english: ‘She walks a long way.’
+ 
+     startTime: 386687
+     endTime: 388856
+     lushootseed: ɬustabəxʷ kʷi dsʔəladᶻiʔɬ
+     morphemes: [ɬu=stab=axʷ,kʷi,d=s=ʔəladᶻ•iʔɬ]
+     morphemeGloss: [irr=what=now,rem,1sg.po=nm=care.for•child]
+     english: ‘ “What will I use for a babysitter?’
+ 
+     startTime: 390441
+     endTime: 392790
+     lushootseed: ɬustabəxʷ kʷi ɬasʔəladᶻiʔɬyic
+     morphemes: [ɬu=stab=axʷ,kʷi,ɬu=ʔas–ʔəladᶻ•iʔɬ–yi–t–s]
+     morphemeGloss: [irr=what=now,rem,irr=stat–care.for•child–dat–ics–1sg.obj]
+     english: ‘ “Who will babysit for me?” ’
+ 
+     startTime: 392913
+     endTime: 393703
+     lushootseed: həbuʔ
+     morphemes: [həbuʔ]
+     morphemeGloss: [haboo]
+     english: AS: ‘Haboo.’
+ 
+     startTime: 394939
+     endTime: 399162
+     lushootseed: gʷəl ʔəšudxʷ tiʔəʔ haʔɬ p’q’ac
+     morphemes: [gʷəl,ʔas–šuɬ–dxʷ,tiʔəʔ,haʔɬ,p’q’ac]
+     morphemeGloss: [sconj,stat–see–dc,prox,good,rotten.wood]
+     english: SSP: ‘And she sees a good old rotten log.’
+ 
+     startTime: 399662
+     endTime: 402266
+     lushootseed: dᶻubud dᶻubud dᶻubud
+     morphemes: [dᶻubu–t,dᶻubu–t,dᶻubu–t]
+     morphemeGloss: [kick–ics,kick–ics,kick–ics]
+     english: ‘She kicks it, kicks it, and kicks it.’
+ 
+     startTime: 403272
+     endTime: 404858
+     lushootseed: tiləb ʔut[ab]
+     morphemes: [tiləb,ʔu–tab]
+     morphemeGloss: [immediately,pfv–do]
+     english: ‘Right away it moves.’
+ 
+     startTime: 405909
+     endTime: 410595
+     lushootseed: yaʔɬ ʔugʷədil tiʔəʔ p̓q̓ac xʷiˑʔ gʷəsʔəx̌ids
+     morphemes: [yaʔɬ,ʔu–gʷəd–il,tiʔəʔ,p̓q̓ac,xʷiʔ,gʷə=s=ʔəx̌id=s]
+     morphemeGloss: [be.unable,pfv–down–inch,prox,rotten.wood,neg,sbj=nm=what.happened=3po]
+     english: ‘In vain it tries to get up, this rotten log. It doesn’t.’
+ 
 #     startTime: 
 #     endTime: 
-#     lushootseed: diɬ sdaʔs
-#     morphemes: [diɬ	sdaʔ–s]
-#     morphemeGloss: [foc	name–3po]
-#     english: SSP: ‘That is its name.’
+#     lushootseed: xʷiˑʔ gʷəsʔəx̌ids
+#     morphemes: xʷiʔ	gʷə=s=ʔəx̌id=s
+#     morphemeGloss: neg	sbj=nm=what.happened=3po
+#     english: ‘It doesn’t.’
 # 
-#     startTime: 
+#     startTime:
 #     endTime: 
-#     lushootseed: duqʷač kʷi sədaʔad[s]əxʷ
-#     morphemes: [duqʷač	kʷi	s=lə=daʔa–t=s=axʷ]
-#     morphemeGloss: [Nookachamps	rem	nm=prog=name–ics=3po=now]
-#     english: ‘What she is naming it now is Nookachamps.’
+#     lushootseed: paƛ’aƛ’ x̌ʷul’ ʔəsgʷədil
+#     morphemes: paƛ’aƛ’	x̌ʷul’	ʔas–gʷəd–il
+#     morphemeGloss: worthless	just	stat–down–inch
+#     english: ‘It just sits there.’
 # 
-#     startTime: 
+#     startTime:
 #     endTime: 
-#     lushootseed: cədiləxʷ tiʔəiɬ lədaʔad
-#     morphemes: [cədiɬ=axʷ	tiʔiɬ	lə=daʔa–t]
-#     morphemeGloss: [he=now	dist	prog=name–ics]
-#     english: ‘What she names it is that.’
+#     lushootseed: bədᶻubud
+#     morphemes: bə=dᶻubu–t
+#     morphemeGloss: add=kick–ics
+#     english: ‘She kicks it again,’
 # 
-#     startTime: 
+#     startTime:
 #     endTime: 
-#     lushootseed: diɬ duqʷač tiʔiɬ
-#     morphemes: [diɬ	duqʷač	tiʔiɬ]
-#     morphemeGloss: [foc	duqʷač	dist]
-#     english: ‘That one’s the Nookachamp.’
+#     lushootseed: gʷəl bəhuyil p’q’ac
+#     morphemes: gʷəl	bə=huyu–il	p’q’ac
+#     morphemeGloss: sconj	add=made–inch	rotten.wood
+#     english: ‘And it became a rotten log.’
 # 
-#     startTime: 
+#     startTime:
 #     endTime: 
-#     lushootseed: ʔuˑx̌ʷ
-#     morphemes: [ʔux̌ʷ]
-#     morphemeGloss: [go]
+#     lushootseed: gʷəl bəʔibəˑš
+#     morphemes: gʷəl	bə=ʔibəš
+#     morphemeGloss: sconj	add=travel
+#     english: ‘And she walked on.’
+# 
+#     startTime:
+#     endTime: 
+#     lushootseed: bəɬčis tiʔəʔ dəč’uʔ
+#     morphemes: bə=ɬčil–s	tiʔəʔ	dəč’uʔ
+#     morphemeGloss: add=arrive–altv	prox	one
+#     english: ‘She comes to another.’
+# 
+#     startTime:
+#     endTime: 
+#     lushootseed: gʷəl bədᶻubud
+#     morphemes: gʷəl	bə=dᶻubu–t
+#     morphemeGloss: sconj	add=kick–ics
+#     english: ‘And again she kicks it.’
+# 
+#     startTime:
+#     endTime: 
+#     lushootseed: yaʔɬ ʔugʷədiˑl
+#     morphemes: yaʔɬ	ʔu–gʷəd–il
+#     morphemeGloss: be.unable	pfv–down–inch
+#     english: ‘It tries in vain to get up.’
+# 
+#     startTime:
+#     endTime: 
+#     lushootseed: xʷiʔ gʷəsuhuys ʔaciɬtalbixʷ
+#     morphemes: xʷiʔ	gʷə=s=ʔu–huyu=s	ʔaciɬtalbixʷ
+#     morphemeGloss: neg	sbj=nm=pfv–made=3po	people
+#     english: ‘It doesn’t become a person.’
+# 
+#     startTime:
+#     endTime: 
+#     lushootseed: həbuʔ
+#     morphemes: həbuʔ
+#     morphemeGloss: haboo
+#     english: AS: ‘Haboo.’
+# 
+#     startTime:
+#     endTime: 
+#     lushootseed: ləbədᶻubud
+#     morphemes: lə=bə=dᶻubu–t
+#     morphemeGloss: prog=add=kick–ics
+#     english: SSP: ‘She kicks it again.’
+# 
+#     startTime:
+#     endTime: 
+#     lushootseed: gʷəl bəp’q’acil
+#     morphemes: gʷəl	bə=p’q’ac–il
+#     morphemeGloss: sconj	add=rotten.wood–inch
+#     english: ‘And becomes a log.’
+# 
+#     startTime:
+#     endTime: 
+#     lushootseed: ʔuˑx̌ʷ tsiʔəˑʔ
+#     morphemes: ʔux̌ʷ	tsiʔəʔ
+#     morphemeGloss: go	prox:fem
 #     english: ‘She goes.’
 # 
-#     startTime: 
+#     startTime:
 #     endTime: 
-#     lushootseed: gʷəl ʔalil tiʔiɬ lil
-#     morphemes: [gʷəl	ʔal–il	tiʔiɬ	lil]
-#     morphemeGloss: [sconj	at–inch	dist	far]
-#     english: ‘And she arrives a long way off.’
+#     lushootseed: gʷəl bəɬčis tiʔəʔ haˑʔɬ p’q’ac
+#     morphemes: gʷəl	bə=ɬčil–s	tiʔəʔ	haʔɬ	p’q’ac
+#     morphemeGloss: sconj	add=arrive–altv	prox	good	rotten.wood
+#     english: ‘And again she comes to a good log.’
 # 
-#     startTime: 
+#     startTime:
 #     endTime: 
-#     lushootseed: lil tiʔiɬ sʔibəš[s]
-#     morphemes: [lil	tiʔiɬ	s=ʔibəš=s]
-#     morphemeGloss: [far	dist	nm=travel=3po]
-#     english: ‘She walks a long way.’
+#     lushootseed: dᶻubud
+#     morphemes: dᶻubu–t
+#     morphemeGloss: kick–ics
+#     english: ‘She kicks it.’
 # 
-#     startTime: 
+#     startTime:
 #     endTime: 
-#     lushootseed: ɬustabəxʷ kʷi dsʔəladᶻiʔɬ
-#     morphemes: [ɬu=stab=axʷ	kʷi	 d=s=ʔəladᶻ•iʔɬ]
-#     morphemeGloss: [irr=what=now	rem	 1sg.po=nm=care.for•child]
-#     english: ‘ “What will I use for a babysitter?’
+#     lushootseed: dᶻubud ʔə kʷi buusaɬ 
+#     morphemes: dᶻubu–t	ʔə	kʷi	buus•aɬ
+#     morphemeGloss: kick–ics	Pr	rem	four•cls
+#     english: ‘She kicks it four times.’
 # 
-#     startTime: 
+#     startTime:
 #     endTime: 
-#     lushootseed: ɬustabəxʷ kʷi ɬasʔəladᶻiʔɬyic
-#     morphemes: [ɬu=stab=axʷ	kʷi	ɬu=ʔas–ʔəladᶻ•iʔɬ–yi–t–s]
-#     morphemeGloss: [irr=what=now	rem	irr=stat–care.for•child–dat–ics–1sg.obj]
-#     english: ‘ “Who will babysit for me?” ’
+#     lushootseed: yaʔɬ ʔugʷədil 
+#     morphemes: yaʔɬ	ʔu–gʷəd–il
+#     morphemeGloss: be.unable	pfv–down–inch
+#     english: ‘It is unable to get up.’
 # 
-# həbuʔ
-# həbuʔ
-# haboo
-# AS: ‘Haboo.’
+#     startTime:
+#     endTime: 
+#     lushootseed: xʷiʔ gʷəsgʷəgʷadəds
+#     morphemes: xʷiʔ	gʷə=s=gʷə–gʷad–t=s
+#     morphemeGloss: neg	sbj=nm=attn–speak–ics=3po
+#     english: ‘It can’t speak a word.’
 # 
-# gʷəl ʔəšudxʷ tiʔəʔ haʔɬ p’q’ac
-# gʷəl	ʔas–šuɬ–dxʷ	tiʔəʔ	haʔɬ	p’q’ac
-# sconj	stat–see–dc	prox	good	rotten.wood
-# SSP: ‘And she sees a good old rotten log.’
+#     startTime:
+#     endTime: 
+#     lushootseed: həbuʔ
+#     morphemes: həbuʔ
+#     morphemeGloss: haboo
+#     english: AS: ‘Haboo.’
 # 
-# dᶻubud dᶻubud dᶻubud
-# dᶻubu–t	dᶻubu–t	dᶻubu–t
-# kick–ics	kick–ics	kick–ics
-# ‘She kicks it, kicks it, and kicks it.’
+#     startTime:
+#     endTime: 
+#     lushootseed: huy sixʷ bədᶻubdᶻubudəxʷ
+#     morphemes: huy	sixʷ	bə=dᶻub–dᶻubu–t=axʷ
+#     morphemeGloss: sconj	ptcl	add=dstr–kick–ics=now
+#     english: SSP: ‘Then again she kicks it.’
 # 
-# tiləb ʔut[ab]
-# tiləb	ʔu–tab
-# immediately	pfv–do
-# ‘Right away it moves.’
+#     startTime:
+#     endTime: 
+#     lushootseed: bədᶻubudəxʷ
+#     morphemes: bə=dᶻubu–t=axʷ
+#     morphemeGloss: add=kick–ics=now
+#     english: ‘She kicks it again.’
 # 
-# yaʔɬ ʔugʷədil tiʔəʔ p’q’ac
-# yaʔɬ	ʔu–gʷəd–il	tiʔəʔ	p’q’ac
-# be.unable	pfv–down–inch	prox	rotten.wood
-# ‘In vain it tries to get up, this rotten log.’
+#     startTime:
+#     endTime: 
+#     lushootseed: dᶻubud
+#     morphemes: dᶻubu–t
+#     morphemeGloss: kick–ics
+#     english: ‘And kicks it.’
 # 
-# xʷiˑʔ gʷəsʔəx̌ids
-# xʷiʔ	gʷə=s=ʔəx̌id=s
-# neg	sbj=nm=what.happened=3po
-# ‘It doesn’t.’
+#     startTime:
+#     endTime: 
+#     lushootseed: tiˑləb ʔutab
+#     morphemes: tiləb	ʔu–tab
+#     morphemeGloss: immediately	pfv–what
+#     english: ‘Right away it moves.’
 # 
-# paƛ’aƛ’ x̌ʷul’ ʔəsgʷədil
-# paƛ’aƛ’	x̌ʷul’	ʔas–gʷəd–il
-# worthless	just	stat–down–inch
-# ‘It just sits there.’
+#     startTime:
+#     endTime: 
+#     lushootseed: tiləb ʔuhuyil p’q’ac
+#     morphemes: tiləb	ʔu–huyu–il	p’q’ac
+#     morphemeGloss: immediately	pfv–made–inch	rotten.wood
+#     english: ‘Right away it becomes a rotten log.’
 # 
-# bədᶻubud
-# bə=dᶻubu–t
-# add=kick–ics
-# ‘She kicks it again,’
-# 
-# gʷəl bəhuyil p’q’ac
-# gʷəl	bə=huyu–il	p’q’ac
-# sconj	add=made–inch	rotten.wood
-# ‘And it became a rotten log.’
-# 
-# gʷəl bəʔibəˑš
-# gʷəl	bə=ʔibəš
-# sconj	add=travel
-# ‘And she walked on.’
-# 
-# bəɬčis tiʔəʔ dəč’uʔ
-# bə=ɬčil–s	tiʔəʔ	dəč’uʔ
-# add=arrive–altv	prox	one
-# ‘She comes to another.’
-# 
-# gʷəl bədᶻubud
-# gʷəl	bə=dᶻubu–t
-# sconj	add=kick–ics
-# ‘And again she kicks it.’
-# 
-# yaʔɬ ʔugʷədiˑl
-# yaʔɬ	ʔu–gʷəd–il
-# be.unable	pfv–down–inch
-# ‘It tries in vain to get up.’
-# 
-# xʷiʔ gʷəsuhuys ʔaciɬtalbixʷ
-# xʷiʔ	gʷə=s=ʔu–huyu=s	ʔaciɬtalbixʷ
-# neg	sbj=nm=pfv–made=3po	people
-# ‘It doesn’t become a person.’
-# 
-# həbuʔ
-# həbuʔ
-# haboo
-# AS: ‘Haboo.’
-# 
-# ləbədᶻubud
-# lə=bə=dᶻubu–t
-# prog=add=kick–ics
-# SSP: ‘She kicks it again.’
-# 
-# gʷəl bəp’q’acil
-# gʷəl	bə=p’q’ac–il
-# sconj	add=rotten.wood–inch
-# ‘And becomes a log.’
-# 
-# ʔuˑx̌ʷ tsiʔəˑʔ
-# ʔux̌ʷ	tsiʔəʔ
-# go	prox:fem
-# ‘She goes.’
-# 
-# gʷəl bəɬčis tiʔəʔ haˑʔɬ p’q’ac
-# gʷəl	bə=ɬčil–s	tiʔəʔ	haʔɬ	p’q’ac
-# sconj	add=arrive–altv	prox	good	rotten.wood
-# ‘And again she comes to a good log.’
-# 
-# dᶻubud
-# dᶻubu–t
-# kick–ics
-# ‘She kicks it.’
-# 
-# dᶻubud ʔə kʷi buusaɬ 
-# dᶻubu–t	ʔə	kʷi	buus•aɬ
-# kick–ics	Pr	rem	four•cls
-# ‘She kicks it four times.’
-# 
-# yaʔɬ ʔugʷədil 
-# yaʔɬ	ʔu–gʷəd–il
-# be.unable	pfv–down–inch
-# ‘It is unable to get up.’
-# 
-# xʷiʔ gʷəsgʷəgʷadəds
-# xʷiʔ	gʷə=s=gʷə–gʷad–t=s
-# neg	sbj=nm=attn–speak–ics=3po
-# ‘It can’t speak a word.’
-# 
-# həbuʔ
-# həbuʔ
-# haboo
-# AS: ‘Haboo.’
-# 
-# huy sixʷ bədᶻubdᶻubudəxʷ
-# huy	sixʷ	bə=dᶻub–dᶻubu–t=axʷ
-# sconj	ptcl	add=dstr–kick–ics=now
-# SSP: ‘Then again she kicks it.’
-# 
-# bədᶻubudəxʷ
-# bə=dᶻubu–t=axʷ
-# add=kick–ics=now
-# ‘She kicks it again.’
-# 
-# dᶻubud
-# dᶻubu–t
-# kick–ics
-# ‘And kicks it.’
-# 
-# tiˑləb ʔutab
-# tiləb	ʔu–tab
-# immediately	pfv–what
-# ‘Right away it moves.’
-# 
-# tiləb ʔuhuyil p’q’ac
-# tiləb	ʔu–huyu–il	p’q’ac
-# immediately	pfv–made–inch	rotten.wood
-# ‘Right away it becomes a rotten log.’
-# 
-# huy, bəʔibəšəxʷ 
-# huy	bə=ʔibəš=axʷ
-# sconj	add=travel=now
-# ‘Then, she walks again.’
+#     startTime:
+#     endTime: 
+#     lushootseed: huy, bəʔibəšəxʷ 
+#     morphemes: huy	bə=ʔibəš=axʷ
+#     morphemeGloss: sconj	add=travel=now
+#     english: ‘Then, she walks again.’
 # 
 # mmmm
 # ʔi gʷəl ɬčis tiʔəʔ haˑʔɬ p’q’aˑc ʔəšaˑb
