@@ -982,20 +982,20 @@ lines:
 #     morphemeGloss: neg	sbj=nm=what.happened=3po
 #     english: ‘It doesn’t.’
 # 
-#     startTime:
-#     endTime: 
-#     lushootseed: paƛ’aƛ’ x̌ʷul’ ʔəsgʷədil
-#     morphemes: paƛ’aƛ’	x̌ʷul’	ʔas–gʷəd–il
-#     morphemeGloss: worthless	just	stat–down–inch
-#     english: ‘It just sits there.’
-# 
-#     startTime:
-#     endTime: 
-#     lushootseed: bədᶻubud
-#     morphemes: bə=dᶻubu–t
-#     morphemeGloss: add=kick–ics
-#     english: ‘She kicks it again,’
-# 
+     startTime: 410657
+     endTime: 412136
+     lushootseed: paƛ̓aƛ̓ x̌ʷul̓ ʔəsgʷədil
+     morphemes: [paƛ̓aƛ̓,x̌ʷul̓,ʔas–gʷəd–il]
+     morphemeGloss: [worthless,just,stat–down–inch]
+     english: ‘It just sits there.’
+ 
+     startTime: 412521
+     endTime: 416314
+     lushootseed: bədᶻubud gʷəl bəhuyil p̓q̓ac gʷəl bəʔibəˑš
+     morphemes: [bə=dᶻubu–t,gʷəl,bə=huyu–il,p̓q̓ac,gʷəl,bə=ʔibəš]
+     morphemeGloss: [add=kick–ics,sconj,add=made–inch,rotten.wood,sconj,add=travel]
+     english: ‘She kicks it again, and it became a rotten log. And she walked on.’
+ 
 #     startTime:
 #     endTime: 
 #     lushootseed: gʷəl bəhuyil p’q’ac
@@ -1010,27 +1010,27 @@ lines:
 #     morphemeGloss: sconj	add=travel
 #     english: ‘And she walked on.’
 # 
-#     startTime:
-#     endTime: 
-#     lushootseed: bəɬčis tiʔəʔ dəč’uʔ
-#     morphemes: bə=ɬčil–s	tiʔəʔ	dəč’uʔ
-#     morphemeGloss: add=arrive–altv	prox	one
-#     english: ‘She comes to another.’
-# 
-#     startTime:
+     startTime: 416621
+     endTime: 419105
+     lushootseed: bəɬčis tiʔəʔ dəč’uʔ gʷəl bədᶻubud
+     morphemes: [bə=ɬčil–s,tiʔəʔ,dəč’uʔ,gʷəl,bə=dᶻubu–t]
+     morphemeGloss: [add=arrive–altv,prox,one,sconj,add=kick–ics]
+     english: ‘She comes to another. And again she kicks it.’
+ 
+#     startTime: 
 #     endTime: 
 #     lushootseed: gʷəl bədᶻubud
 #     morphemes: gʷəl	bə=dᶻubu–t
 #     morphemeGloss: sconj	add=kick–ics
 #     english: ‘And again she kicks it.’
 # 
-#     startTime:
-#     endTime: 
-#     lushootseed: yaʔɬ ʔugʷədiˑl
-#     morphemes: yaʔɬ	ʔu–gʷəd–il
-#     morphemeGloss: be.unable	pfv–down–inch
-#     english: ‘It tries in vain to get up.’
-# 
+     startTime: 419385
+     endTime: 423756
+     lushootseed: yaʔɬ ʔugʷədiˑl xʷiʔ gʷəsuhuys ʔaciɬtalbixʷ
+     morphemes: [yaʔɬ,ʔu–gʷəd–il,xʷiʔ,gʷə=s=ʔu–huyu=s,ʔaciɬtalbixʷ]
+     morphemeGloss: [be.unable,pfv–down–inch,neg,sbj=nm=pfv–made=3po,people]
+     english: ‘It tries in vain to get up. It doesn’t become a person.’
+ 
 #     startTime:
 #     endTime: 
 #     lushootseed: xʷiʔ gʷəsuhuys ʔaciɬtalbixʷ
@@ -1038,62 +1038,62 @@ lines:
 #     morphemeGloss: neg	sbj=nm=pfv–made=3po	people
 #     english: ‘It doesn’t become a person.’
 # 
-#     startTime:
-#     endTime: 
-#     lushootseed: həbuʔ
-#     morphemes: həbuʔ
-#     morphemeGloss: haboo
-#     english: AS: ‘Haboo.’
-# 
-#     startTime:
-#     endTime: 
-#     lushootseed: ləbədᶻubud
-#     morphemes: lə=bə=dᶻubu–t
-#     morphemeGloss: prog=add=kick–ics
-#     english: SSP: ‘She kicks it again.’
-# 
-#     startTime:
-#     endTime: 
-#     lushootseed: gʷəl bəp’q’acil
-#     morphemes: gʷəl	bə=p’q’ac–il
-#     morphemeGloss: sconj	add=rotten.wood–inch
-#     english: ‘And becomes a log.’
-# 
-#     startTime:
-#     endTime: 
-#     lushootseed: ʔuˑx̌ʷ tsiʔəˑʔ
-#     morphemes: ʔux̌ʷ	tsiʔəʔ
-#     morphemeGloss: go	prox:fem
-#     english: ‘She goes.’
-# 
-#     startTime:
+     startTime: 423862
+     endTime: 424382
+     lushootseed: həbuʔ
+     morphemes: [həbuʔ]
+     morphemeGloss: [haboo]
+     english: AS: ‘Haboo.’
+ 
+     startTime: 424683
+     endTime: 425853
+     lushootseed: ləbədᶻubud
+     morphemes: [lə=bə=dᶻubu–t]
+     morphemeGloss: [prog=add=kick–ics]
+     english: SSP: ‘She kicks it again.’
+ 
+     startTime: 426399
+     endTime: 427408
+     lushootseed: gʷəl bəp’q’acil
+     morphemes: [gʷəl,bə=p’q’ac–il]
+     morphemeGloss: [sconj,add=rotten.wood–inch]
+     english: ‘And becomes a log.’
+ 
+     startTime: 427958
+     endTime: 434489
+     lushootseed: ʔuˑx̌ʷ tsiʔəˑʔ gʷəl bəɬčis tiʔəʔ haˑʔɬ p̓q̓ac
+     morphemes: [ʔux̌ʷ,tsiʔəʔ,gʷəl,bə=ɬčil–s,tiʔəʔ,haʔɬ,p̓q̓ac]
+     morphemeGloss: [go,prox:fem,sconj,add=arrive–altv,prox,good,rotten.wood]
+     english: ‘She goes. And again she comes to a good log.’
+ 
+#     startTime: 
 #     endTime: 
 #     lushootseed: gʷəl bəɬčis tiʔəʔ haˑʔɬ p’q’ac
 #     morphemes: gʷəl	bə=ɬčil–s	tiʔəʔ	haʔɬ	p’q’ac
 #     morphemeGloss: sconj	add=arrive–altv	prox	good	rotten.wood
 #     english: ‘And again she comes to a good log.’
 # 
-#     startTime:
-#     endTime: 
-#     lushootseed: dᶻubud
-#     morphemes: dᶻubu–t
-#     morphemeGloss: kick–ics
-#     english: ‘She kicks it.’
-# 
-#     startTime:
-#     endTime: 
-#     lushootseed: dᶻubud ʔə kʷi buusaɬ 
-#     morphemes: dᶻubu–t	ʔə	kʷi	buus•aɬ
-#     morphemeGloss: kick–ics	Pr	rem	four•cls
-#     english: ‘She kicks it four times.’
-# 
-#     startTime:
-#     endTime: 
-#     lushootseed: yaʔɬ ʔugʷədil 
-#     morphemes: yaʔɬ	ʔu–gʷəd–il
-#     morphemeGloss: be.unable	pfv–down–inch
-#     english: ‘It is unable to get up.’
-# 
+     startTime: 435070
+     endTime: 435915
+     lushootseed: dᶻubud
+     morphemes: [dᶻubu–t]
+     morphemeGloss: [kick–ics]
+     english: ‘She kicks it.’
+ 
+     startTime: 436070
+     endTime: 437362
+     lushootseed: dᶻubud ʔə kʷi buusaɬ 
+     morphemes: [dᶻubu–t,ʔə,kʷi,buus•aɬ]
+     morphemeGloss: [kick–ics,Pr,rem,four•cls]
+     english: ‘She kicks it four times.’
+ 
+     startTime: 437746
+     endTime: 440904
+     lushootseed: yaʔɬ ʔugʷədil xʷiʔ gʷəsgʷəgʷadəds
+     morphemes: [yaʔɬ,ʔu–gʷəd–il,xʷiʔ,gʷə=s=gʷə–gʷad–t=s]
+     morphemeGloss: [be.unable,pfv–down–inch,neg,sbj=nm=attn–speak–ics=3po]
+     english: ‘It is unable to get up. It can’t speak a word.’
+ 
 #     startTime:
 #     endTime: 
 #     lushootseed: xʷiʔ gʷəsgʷəgʷadəds
@@ -1101,115 +1101,140 @@ lines:
 #     morphemeGloss: neg	sbj=nm=attn–speak–ics=3po
 #     english: ‘It can’t speak a word.’
 # 
+     startTime: 441125
+     endTime: 441821
+     lushootseed: həbuʔ
+     morphemes: [həbuʔ]
+     morphemeGloss: [haboo]
+     english: AS: ‘Haboo.’
+ 
+     startTime: 442093
+     endTime: 444058
+     lushootseed: huy sixʷ bədᶻubdᶻubudəxʷ
+     morphemes: [huy,sixʷ,bə=dᶻub–dᶻubu–t=axʷ]
+     morphemeGloss: [sconj,ptcl,add=dstr–kick–ics=now]
+     english: SSP: ‘Then again she kicks it.’
+ 
+     startTime: 445375
+     endTime: 446549
+     lushootseed: bədᶻubudəxʷ
+     morphemes: [bə=dᶻubu–t=axʷ]
+     morphemeGloss: [add=kick–ics=now]
+     english: ‘She kicks it again.’
+ 
+     startTime: 448037
+     endTime: 448719
+     lushootseed: dᶻubud
+     morphemes: [dᶻubu–t]
+     morphemeGloss: [kick–ics]
+     english: ‘And kicks it.’
+ 
+     startTime: 449775
+     endTime: 451209
+     lushootseed: tiˑləb ʔutab
+     morphemes: [tiləb,ʔu–tab]
+     morphemeGloss: [immediately,pfv–what]
+     english: ‘Right away it moves.’
+ 
+     startTime: 452800
+     endTime: 454547
+     lushootseed: tiləb ʔuhuyil p̓q̓ac
+     morphemes: [tiləb,ʔu–huyu–il,p̓q̓ac]
+     morphemeGloss: [immediately,pfv–made–inch,rotten.wood]
+     english: ‘Right away it becomes a rotten log.’
+ 
+     startTime: 454663
+     endTime:  457266
+     lushootseed: huy, bəʔibəšəxʷ (mmmmm)
+     morphemes: [huy,bə=ʔibəš=axʷ]
+     morphemeGloss: [sconj,add=travel=now]
+     english: ‘Then, she walks again.’
+ 
+# mmmm
+
+     startTime: 457654
+     endTime: 462810
+     lushootseed:  ʔi gʷəl ɬčis tiʔəʔ haˑʔɬ p̓q̓aˑc ʔəšaˑb
+     morphemes: [ʔi,gʷəl,ɬčil–s,tiʔəʔ,haʔɬ,p̓q̓ac,ʔas–šab]
+     morphemeGloss: [intj,sconj,arrive–altv,prox,good,rotten.wood,stat–dry]
+     english:  ‘Oh, and she comes to a good rotten log that is dry.’
+ 
+     startTime: 463208
+     endTime: 465774
+     lushootseed:  haˑʔɬ kʷədiʔ səshuˑys
+     morphemes: [haʔɬ,kʷədiʔ,s=ʔas–huyu=s]
+     morphemeGloss: [good,rem.dma,nm=stat–made=3po]
+     english:  ‘That one that is made is a good one.’
+ 
+     startTime: 466500
+     endTime: 469505
+     lushootseed:  huy dᶻubud ʔə tiʔiɬ buusaɬ
+     morphemes: [huy,dᶻubu–t,ʔə,tiʔiɬ,buus•aɬ]
+     morphemeGloss: [sconj,kick–ics,Pr,dist,four•cls]
+     english:  ‘Then she kicks it four times.’
+ 
 #     startTime:
-#     endTime: 
-#     lushootseed: həbuʔ
+#     endTime:
+#     lushootseed:  tiləb ʔugʷədil tsiʔəʔ ɬuƛ’
+#     morphemes: tiləb	ʔu–gʷəd–il	tsiʔəʔ	ɬuƛ’
+#     morphemeGloss: immediately	pfv–down–inch	prox:fem	old
+#     english:  ‘Right away, an old lady sat up.’
+# 
+#     startTime:
+#     endTime:
+#     lushootseed:  ʔəsx̌ʷuq’ʷdis ʔə tiʔəʔ sqiqəlikʷs
+#     morphemes: ʔas–x̌ʷuq’ʷdis	ʔə	tiʔəʔ	s=qi–qəlikʷ=s
+#     morphemeGloss: stat–pinned	Pr	prox	nm=attn–blanket=3po
+#     english:  ‘She has a little blanket pinned around her.’
+# 
+#     startTime:
+#     endTime:
+#     lushootseed:  həbuʔ
 #     morphemes: həbuʔ
 #     morphemeGloss: haboo
-#     english: AS: ‘Haboo.’
+#     english:  AS: ‘Haboo.’
 # 
 #     startTime:
-#     endTime: 
-#     lushootseed: huy sixʷ bədᶻubdᶻubudəxʷ
-#     morphemes: huy	sixʷ	bə=dᶻub–dᶻubu–t=axʷ
-#     morphemeGloss: sconj	ptcl	add=dstr–kick–ics=now
-#     english: SSP: ‘Then again she kicks it.’
+#     endTime:
+#     lushootseed:  gʷəl ʔugʷəgʷadəd,
+#     morphemes: gʷəl	ʔu–gʷə–gʷad–t
+#     morphemeGloss: sconj	pfv–attn–speak–ics
+#     english:  SSP: ‘And she speaks.’
 # 
 #     startTime:
-#     endTime: 
-#     lushootseed: bədᶻubudəxʷ
-#     morphemes: bə=dᶻubu–t=axʷ
-#     morphemeGloss: add=kick–ics=now
-#     english: ‘She kicks it again.’
+#     endTime:
+#     lushootseed:  šəwu dʔibač 
+#     morphemes: šəwu	d–ʔibač
+#     morphemeGloss: intj	1sg.po–grand.child
+#     english:  ‘ “Oh, my granddaughter,’
 # 
 #     startTime:
-#     endTime: 
-#     lushootseed: dᶻubud
-#     morphemes: dᶻubu–t
-#     morphemeGloss: kick–ics
-#     english: ‘And kicks it.’
+#     endTime:
+#     lushootseed:  šu ʔuqəɬ čəd tasʔiʔitut
+#     morphemes: šu	ʔu–qɬ	čəd	tu=ʔas–ʔi–ʔitut
+#     morphemeGloss: intj	pfv–awake	1sg.sub	past=stat–attn–sleep
+#     english:  ‘ “I have awakened, I was having a little sleep.” ’
 # 
 #     startTime:
-#     endTime: 
-#     lushootseed: tiˑləb ʔutab
-#     morphemes: tiləb	ʔu–tab
-#     morphemeGloss: immediately	pfv–what
-#     english: ‘Right away it moves.’
+#     endTime:
+#     lushootseed:  gʷədil kiaʔ gʷədil
+#     morphemes: gʷəd–il	kiaʔ	gʷəd–il
+#     morphemeGloss: down–inch	grandmother	down–inch
+#     english:  ‘ “Sit up, grandmother, sit up.’
 # 
 #     startTime:
-#     endTime: 
-#     lushootseed: tiləb ʔuhuyil p’q’ac
-#     morphemes: tiləb	ʔu–huyu–il	p’q’ac
-#     morphemeGloss: immediately	pfv–made–inch	rotten.wood
-#     english: ‘Right away it becomes a rotten log.’
+#     endTime:
+#     lushootseed:  ləʔibəš čəd
+#     morphemes: lə=ʔibəš	čəd
+#     morphemeGloss: prog=travel	1sg.sub
+#     english:  ‘ “I am travelling.’
 # 
 #     startTime:
-#     endTime: 
-#     lushootseed: huy, bəʔibəšəxʷ 
-#     morphemes: huy	bə=ʔibəš=axʷ
-#     morphemeGloss: sconj	add=travel=now
-#     english: ‘Then, she walks again.’
-# 
-# mmmm
-# ʔi gʷəl ɬčis tiʔəʔ haˑʔɬ p’q’aˑc ʔəšaˑb
-# ʔi	gʷəl	ɬčil–s	tiʔəʔ	haʔɬ	p’q’ac	ʔas–šab
-# intj	sconj	arrive–altv	prox	good	rotten.wood	stat–dry
-# ‘Oh, and she comes to a good rotten log that is dry.’
-# 
-# haˑʔɬ kʷədiʔ səshuˑys
-# haʔɬ	kʷədiʔ	s=ʔas–huyu=s
-# good	rem.dma	nm=stat–made=3po
-# ‘That one that is made is a good one.’
-# 
-# huy dᶻubud ʔə tiʔiɬ buusaɬ
-# huy	dᶻubu–t	ʔə	tiʔiɬ	buus•aɬ
-# sconj	kick–ics	Pr	dist	four•cls
-# ‘Then she kicks it four times.’
-# 
-# tiləb ʔugʷədil tsiʔəʔ ɬuƛ’
-# tiləb	ʔu–gʷəd–il	tsiʔəʔ	ɬuƛ’
-# immediately	pfv–down–inch	prox:fem	old
-# ‘Right away, an old lady sat up.’
-# 
-# ʔəsx̌ʷuq’ʷdis ʔə tiʔəʔ sqiqəlikʷs
-# ʔas–x̌ʷuq’ʷdis	ʔə	tiʔəʔ	s=qi–qəlikʷ=s
-# stat–pinned	Pr	prox	nm=attn–blanket=3po
-# ‘She has a little blanket pinned around her.’
-# 
-# həbuʔ
-# həbuʔ
-# haboo
-# AS: ‘Haboo.’
-# 
-# gʷəl ʔugʷəgʷadəd,
-# gʷəl	ʔu–gʷə–gʷad–t
-# sconj	pfv–attn–speak–ics
-# SSP: ‘And she speaks.’
-# 
-# šəwu dʔibač 
-# šəwu	d–ʔibač
-# intj	1sg.po–grand.child
-# ‘ “Oh, my granddaughter,’
-# 
-# šu ʔuqəɬ čəd tasʔiʔitut
-# šu	ʔu–qɬ	čəd	tu=ʔas–ʔi–ʔitut
-# intj	pfv–awake	1sg.sub	past=stat–attn–sleep
-# ‘ “I have awakened, I was having a little sleep.” ’
-# 
-# gʷədil kiaʔ gʷədil
-# gʷəd–il	kiaʔ	gʷəd–il
-# down–inch	grandmother	down–inch
-# ‘ “Sit up, grandmother, sit up.’
-# 
-# ləʔibəš čəd
-# lə=ʔibəš	čəd
-# prog=travel	1sg.sub
-# ‘ “I am travelling.’
-# 
-# ɬasʔəladᶻaʔɬyic čəxʷ
-# ɬu=ʔas–ʔəladᶻ•aʔɬ–yi–t–s	čəxʷ
-# irr=stat–care.for•child–dat–ics–1sg.obj	2sg.sub
-# ‘ “You will babysit for me.” ’
+#     endTime:
+#     lushootseed:  ɬasʔəladᶻaʔɬyic čəxʷ
+#     morphemes: ɬu=ʔas–ʔəladᶻ•aʔɬ–yi–t–s	čəxʷ
+#     morphemeGloss: irr=stat–care.for•child–dat–ics–1sg.obj	2sg.sub
+#     english:  ‘ “You will babysit for me.” ’
 # 
 # dxʷʔaləxʷ ti dxʷx̌ədiʔəb tiʔiɬ dxʷʔas 
 # dxʷ–ʔal=axʷ	ti	dxʷ–x̌ədiʔəb	tiʔiɬ	dxʷ–ʔa=s
