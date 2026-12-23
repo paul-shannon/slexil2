@@ -20,6 +20,7 @@ default:
 	@echo s2hv
 	@echo publish
 	@echo publish-alberta
+	@echo publish-pshannon
 	@echo view
 	@echo viewRemote
 	@echo eafscp
@@ -109,6 +110,14 @@ html:
 
 publish-alberta:
 	scp $(HTML.FILE) pshannon@206.12.95.4:www/$(LANGUAGE)/$(HTML.FILE)
+
+publish-pshannon:
+	rsync -a $(HTML.FILE) paulshannnon@pshannon.net:public_html/pshannon.net/$(BASE)/index.html
+	rsync -a $(HELP_FILE) paulshannnon@pshannon.net:public_html/pshannon.net/$(BASE)/
+	rsync -a $(PHOTOS)  paulshannnon@pshannon.net:public_html/pshannon.net/$(BASE)/
+
+view-pshannon:
+	open https://pshannon.net/$(BASE)
 
 publish:
 	scp $(HTML.FILE) $(SCP_HOST):$(LANGUAGE)/$(HTML.FILE)
